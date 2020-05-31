@@ -17,7 +17,7 @@ After entering your information, you will see a ```refreshToken``` in the output
 ```
 **Note**: Your refreshToken is just as valuable as an email/password so treat it with the same care you would a password.
 
-This information was adapted for use with the MMM-Ring module from the underlining ring-client-api (https://github.com/dgreif/ring) wiki entry for **Two Factor Auth** (see https://github.com/dgreif/ring/wiki/Two-Factor-Auth).
+This information was adapted for use with the MMM-Ring module from the underlining ring-client-api (https://github.com/dgreif/ring) wiki entry for **Refresh Tokens** (see https://github.com/dgreif/ring/wiki/Refresh-Tokens).
 
 # Refresh Token Expiration
 
